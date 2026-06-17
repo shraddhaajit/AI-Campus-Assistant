@@ -1,0 +1,42 @@
+STUDENT_REGISTRY = {
+    "S101": {
+        "name": "Arjun Mehta",
+        "branch": "Computer Science & Engineering",
+        "batch": "2023-2027",
+        "hostel_resident": True,
+        "base_attendance": "84%",
+        "total_fee": 120000,
+        "paid_fee": 90000,
+        "pending_fee": 30000,
+    },
+    "S102": {
+        "name": "Priya Sharma",
+        "branch": "Electrical Engineering",
+        "batch": "2024-2028",
+        "hostel_resident": False,
+        "base_attendance": "72%",
+        "total_fee": 110000,
+        "paid_fee": 110000,
+        "pending_fee": 0,
+    },
+    "S103": {
+        "name": "Rohan Das",
+        "branch": "Mechanical Engineering",
+        "batch": "2022-2026",
+        "hostel_resident": True,
+        "base_attendance": "68%",
+        "total_fee": 120000,
+        "paid_fee": 60000,
+        "pending_fee": 60000,
+    },
+    "S104": {
+        "name": "Sneha Reddy",
+        "branch": "Information Technology",
+        "batch": "2023-2027",
+        "hostel_resident": True,
+        "base_attendance": "91%",
+        "total_fee": 125000,
+        "paid_fee": 125000,
+        "pending_fee": 0,
+    }
+}
